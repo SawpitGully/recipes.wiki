@@ -3,10 +3,14 @@ Inspired by Nadiya Hussai's Time to Eat. Basic idea is to have eggs plus a torti
 Ingredients:
 * 2 eggs
 * 1 tortilla
-* stuff to make it delicious. Ex:
-  * 1/8 can of spam - diced and pan fried
-  * cheddar cheese
-  * Salsa after cooking
+* stuff to make it delicious.
+  * Ex 1:
+    * 1/8 can of spam - diced and pan fried
+    * cheddar cheese
+    * Salsa after cooking
+  * Ex 2:
+    * cheese
+    * gochujang
 
 1. Scramble eggs in bowl
 2. Pour eggs into pan
