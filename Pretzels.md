@@ -3,7 +3,7 @@ Cajun Pretzels
 
 # Origin
 
-These are the flavored pretzels that Ellen made when we were kids
+These are the flavored pretzels that Ellen made when we were kids.
 
 # Ingredients
 

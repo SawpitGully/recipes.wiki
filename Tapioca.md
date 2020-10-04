@@ -3,8 +3,8 @@ Seed Pearl Slow-Cooker Tapioca
 
 # Origin
 
-Crock Pot Recipes taken from "Fix It And Forget It" cookbook
-Courtesy of Ellen Barrett
+Crock Pot Recipes taken from "Fix It And Forget It" cookbook,
+Courtesy of Ellen Barrett.
 
 # Ingredients
 
