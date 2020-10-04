@@ -1,11 +1,12 @@
-Neiman’s $250 Chocolate Chip Cookie Recipe
+Ellen's Oatmeal Chocolate Chip Cookie Recipe
 ---
 
-# Introduction
+# Origin
 
-This is Ellen's oatmeal chocolate chip recipe. I hear it's the $250 Neiman Marcus recipe.
+This is Ellen's oatmeal chocolate chip recipe from when we were kids. It was
+labeled as the (infamous) $250 Neiman Marcus recipe.
 
-It's a huge batch--a half batch fits in a normal Kitchenaid stand mixer.
+It's a huge recipe--a half batch fits in a normal Kitchenaid stand mixer.
 
 ## Ellen's comments:
 
