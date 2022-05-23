@@ -13,6 +13,12 @@ It's a huge recipe--a half batch fits in a normal Kitchenaid stand mixer.
 > It makes a great big batch. You can leave out the chocolate bar if you don't
 > have. I usually have chips and nuts.
 
+## Sam's notes
+
+- half a batch is good
+- you can cut the sugar for a less sweet cookie
+- I once did a version with applesauce replacing one egg and they turned out nicely chewy
+
 # Recipe
 
 ## Ingredients
@@ -23,12 +29,12 @@ It's a huge recipe--a half batch fits in a normal Kitchenaid stand mixer.
 * 4 eggs
 * 2 tsp vanilla
 * 4 C flour
-* 5 C blended oatmeal (blend after measuring; Leon adds: I only blend about half of it, for textural reasons)
+* 5 C blended oatmeal (blend after measuring; Leon adds: I only blend about half of it, for textural reasons. Sam says: I don't blend at all)
 * 1 tsp salt
 * 1 tsp baking powder
 * 2 tsp baking soda
 * 24 oz chocolate chips
-* 1 8-oz. grated Hershey Bar (Leon says: I skip this)
+* 1 8-oz. grated Hershey Bar (Leon says: I skip this. Sam says: replace with chips)
 * 3 C chopped nuts
 
 ## Procedure
