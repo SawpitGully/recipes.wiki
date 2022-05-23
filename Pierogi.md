@@ -41,4 +41,4 @@ Boil and rinse - used to do twice, but too bland. Do once.
         - 1x by hand when we decided 2x wasn't enough
     - one cottage cheese - big tub - 16 oz maybe
     - sauerkraut - big jar - 32 oz
-- cut dough with Ikea kids bowl 
+    - cut dough with Ikea kids bowl 
