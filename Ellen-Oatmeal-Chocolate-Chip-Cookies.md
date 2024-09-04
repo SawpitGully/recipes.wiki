@@ -29,7 +29,7 @@ It's a huge recipe--a half batch fits in a normal Kitchenaid stand mixer.
 * 4 eggs
 * 2 tsp vanilla
 * 4 C flour
-* 5 C blended oatmeal (blend after measuring; Leon adds: I only blend about half of it, for textural reasons. Sam says: I don't blend at all)
+* 5 C blended oatmeal (blend after measuring; Leon adds: I only blend about half of it, for textural reasons. Sam says: I don't blend at all. Leon says: Sam is right.)
 * 1 tsp salt
 * 1 tsp baking powder
 * 2 tsp baking soda
