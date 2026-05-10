@@ -1,10 +1,10 @@
 Scaled down from Ellen's version and using butter instead of vegetable shortening:
 
 # Ingredients
-6 tbsp butter (room temp or warm with hands if fridge temp)
-1 cup flour
-1/4 cup of sugar or maybe less for sweet pies 
-Maybe some salt?
+- 6 tbsp butter (room temp or warm with hands if fridge temp)
+- 1 cup flour
+- 1/4 cup of sugar or maybe less for sweet pies 
+- Maybe some salt?
 
 # Directions
 
